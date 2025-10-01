@@ -1,0 +1,17 @@
+{
+  "sample_claim": {
+    "claim_id": "C-1074",
+    "policy": {
+      "policy_id": "P-2001",
+      "policy_type": "Homeowners",
+      "jurisdiction": "NY",
+      "deductible": 1000
+    },
+    "incident": "Slip and fall in apartment hallway; minor head injury; urgent care visit.",
+    "attachments": [],
+    "gold_triage": "eligible"
+  },
+  "baseline_output": "needs_more_info. provide police report.",
+  "template_output": "{\"triage_decision\": \"needs_more_info\", \"rationale\": \"Missing documents.\", \"required_documents\": [\"Police report\"], \"confidence\": 0.6}",
+  "domain_rag_output": "{\"triage_decision\": \"needs_more_info\", \"rationale\": \"More documents needed to verify coverage.\", \"required_documents\": [\"Police report\", \"Proof of ownership\"], \"confidence\": 0.7, \"citations\": [\"policy-7.1\"]}"
+}
